@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    lkpd pplg 3
+
+    <script> 
+        // ========== soal 1 ========== //
+        let beratJeruk = Number(prompt("masukan berat jeruk yang dibeli (dalam KG)"))
+        function cekharga(beratJeruk) {
+            let hargajeruk = 500 * 10
+            let totalharga = hargajeruk * beratJeruk
+            let diskon = 0.05
+
+            alert("total harga jeruk adalah = " + totalharga + "\n" +
+                "anda dapat diskon sebesar 5% = " + (totalharga * diskon) + "\n" +
+                "total harga yang harus anda bayar adalah = " + (totalharga - (totalharga * diskon)) + "\n" +
+                "terima kasih telah berbelanja di toko kami"
+            )
+        }
+
+        cekharga(beratJeruk);
+           
+
+        // ========== soal 2 ========== //
+        let nilai = Number(prompt("masukan angka yang ingin di cek"))
+        function cekAngka(nilai) {
+            let satuan = nilai % 10
+            nilai = nilai - satuan
+
+            let puluhan = nilai % 100
+            nilai = nilai - puluhan
+            puluhan = puluhan / 10
+
+            let ratusan = nilai % 1000
+            nilai = nilai - ratusan
+            ratusan = ratusan / 100
+
+            alert("angka satuan adalah = " + satuan + "\n" +
+                "angka puluhan adalah = " + puluhan + "\n" +
+                "angka ratusan adalah = " + ratusan
+            )
+        }
+        cekAngka(nilai);
+
+
+        // ========== soal 3 ========== //
+        let suhu = Number(prompt("masukan suhu dalam fahrenheit"))
+        function cekSuhu(suhu){
+            suhu = Math.floor((suhu - 32) * 5 / 9)
+            if (suhu >= 300 ) {
+                alert("suhu dalam celcius adalah = " + suhu + "\n" +
+                    "suhu ini panas"
+                )
+            } else if (suhu <= 250) {
+                alert("suhu dalam celcius adalah = " + suhu + "\n" + 
+                    "suhu ini dingin"
+                )
+            } else {
+                alert("suhu dalam celcius adalah = " + suhu + "\n" + 
+                "suhu ini hangat")
+            }
+        }
+
+        cekSuhu(suhu);
+    </script>
+</body>
+</html>

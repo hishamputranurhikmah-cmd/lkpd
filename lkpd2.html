@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>lkpd 2 no 1</title>
+</head>
+<body>
+    <script>
+        //========== lkpd 2 no 1 ==========//
+        // let nama = prompt("masukan nama pegawai")
+        // let gajipokok = Number(prompt("masukan gaji"))
+        // let tunjangan = gajipokok * 0.2
+        // let pajak = (gajipokok + tunjangan) * 0.15
+        // let gaji_bersih = gajipokok + tunjangan - pajak
+
+        // alert("====== Gaji Pegawai =======\n"+
+        //     "Nama Pegawai " + nama + "\n" + 
+        //     "Tunjangan Pegawai" + tunjangan + "\n" +
+        //     "Pajak Pegawai" + pajak + "\n"+
+        //     "Gaji Bersih Karyawan" + gaji_bersih + "\n"
+        // )
+
+
+        // let jam = Number(prompt("masukan jam"))
+        // let menit = Number(prompt("masukan menit"))
+        // let detik = Number(prompt("masukan detik"))
+        // let hitungjam = jam * 3600
+        // let hitungmenit = menit * 60
+        // let hitungtotaldetik = hitungjam + hitungmenit + detik
+
+        // alert("====== Total Detik ======" + "\n" +
+        //     "total detik" + hitungtotaldetik + "\n"
+        // )
+
+        //========== lkpd 2 no 2 ==========//
+        let totaldetik = Number(prompt("masukan total detik"))
+        let jam = Math.floor (totaldetik / 3600)
+        let hitungsisadetikjam = totaldetik % 3600
+        let menit = Math.floor (hitungsisadetikjam / 60)
+        let sisadetikmenit = hitungsisadetikjam % 60
+
+        alert("====== Hitung Detik ======" + "\n" +
+            "jam = " + jam + "\n" +
+            "menit = " + menit + "\n" +
+            "sisa detik = " + sisadetikmenit + "\n"
+        )
+
+    </script>
+</body>
+</html>

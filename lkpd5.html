@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+// no1 forrr
+function cetakFor() {
+    for (let i = 1; i <= 50; i++) {
+        console.log(i);
+    }
+}
+cetakFor();
+
+// no1 while
+function cetakWhile() {
+    let i = 1;
+    while (i <= 50) {
+        console.log(i);
+        i++;
+    }
+}
+cetakWhile();
+
+// no1 do while
+function cetakDoWhile() {
+    let i = 1;
+    do {
+        console.log(i);
+        i++;
+    } while (i <= 50);
+}
+cetakDoWhile();
+
+// no2 for
+function ganjilGenapFor() {
+    for (let i = 1; i <= 50; i++) {
+        if (i % 2 !== 0) {
+            console.log(`Ganjil ${i}`);
+        } else {
+            console.log(`Genap ${i}`);
+        }
+    }
+}
+ganjilGenapFor();
+//no2 while
+function ganjilGenapWhile() {
+    let i = 1;
+    while (i <= 50) {
+        if (i % 2 !== 0) {
+            console.log(`Ganjil ${i}`);
+        } else {
+            console.log(`Genap ${i} `);
+        }
+        i++;
+    }
+}
+ganjilGenapWhile();
+
+//no2 do while
+function ganjilGenapDoWhile() {
+    let i = 1;
+    do {
+        if (i % 2 !== 0) {
+            console.log(`Ganjil ${i}`);
+        } else {
+            console.log(`Genap ${i}`);
+        }
+        i++;
+    } while (i <= 50);
+}
+ganjilGenapDoWhile();
+
+
+//no 5
+function hitungStatistik() {
+    let jumlahBilangan = 20;
+    let total = 0;
+    let terbesar = 0;
+    let terkecil = 0;
+    let sudahAdaAngka = false;
+
+    for (let i = 1; i <= jumlahBilangan; i++) {
+        let inputAngka = prompt(`Masukkan bilangan ke-${i} dari ${jumlahBilangan}:`);
+        let angka = Number(inputAngka);
+
+        if (inputAngka != "" && inputAngka == inputAngka && angka - angka == 0) {
+            if (sudahAdaAngka == false) {
+                terbesar = angka;
+                terkecil = angka;
+                sudahAdaAngka = true;
+            } else {
+                if (angka > terbesar) {
+                    terbesar = angka;
+                }
+                if (angka < terkecil) {
+                    terkecil = angka;
+                }
+            }
+            total += angka;
+        } else {
+            alert("Masukkan angka yang valid!");
+            i--; 
+        }
+    }
+
+    let rataRata = total / jumlahBilangan;
+
+    console.log(`Bilangan Terbesar: ${terbesar}`);
+    console.log(`Bilangan Terkecil: ${terkecil}`);
+    console.log(`Rata-rata: ${rataRata}`);
+
+    alert(`Hasil dari ${jumlahBilangan} bilangan:\n- Terbesar: ${terbesar}\n- Terkecil: ${terkecil}\n- Rata-rata: ${rataRata}`);
+}
+
+hitungStatistik();
+    </script>
+</body>
+</html>

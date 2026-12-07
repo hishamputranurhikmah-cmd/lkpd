@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    //Soal 1
+    //   let PABP = Number(prompt("Masukkan nilai PABP"));
+    //   let Matematika = Number(prompt("Masukkan nilai matematika"));
+    //   let DPK = Number(prompt("Masukkan nilai DPK"));
+    //   let rataRata = (PABP + Matematika + DPK) / 3;
+
+    // function grade() {
+    //   if (rataRata >= 80 && rataRata <= 100) {
+    //     alert("Kamu mendapatkan grade A")
+    //   } else if (rataRata >= 75 && rataRata < 80) {
+    //     alert("Kamu mendapatkan grade B")
+    //   } else if (rataRata >= 65 && rataRata < 75) {
+    //     alert("Kamu mendapatkan grade C")
+    //   } else if (rataRata >= 45 && rataRata < 65) {
+    //     alert("Kamu mendapatkan grade D") 
+    //   } else if (rataRata >= 0 && rataRata <45) {
+    //     alert("Kamu mendapatkan grade E")
+    //   } else {
+    //     alert("Kamu mendapatkan grade K")
+    //   }
+    // }
+
+    // grade();
+
+    //soal 2
+     let kode = prompt("Masukkan no kode pegawai") //22505197803
+    function cariKode () {
+    let golongan = kode.substring(0,1);
+    let tanggal = kode.substring(1,3);
+    let bulan = kode.substring(3,5);
+    let tahun = kode.substring(5,9);
+    let identitas = kode.substring(9,11);
+
+    switch (bulan) {
+      case "01":
+        bulan = "Januari";
+        break;
+      case "02":
+        bulan = "Februari";
+        break;
+      case "03":
+        bulan = "Maret";
+        break;
+      case "04":
+        bulan = "April";
+        break;
+      case "05":
+        bulan = "Mei";
+        break;
+      case "06":
+        bulan = "Juni";
+        break;
+      case "07":
+        bulan = "Juli";
+        break;
+      case "08":
+        bulan = "Agustus";
+        break;
+      case "09":   
+        bulan = "September";
+        break;
+      case "10": 
+        bulan = "Oktober";
+        break;
+      case "11":
+        bulan = "November";
+        break;
+      case "12": 
+        bulan = "Desember";
+        break;
+      default : 
+        bulan = "Tidak valid";
+        break;
+    }
+
+    return (` golongan : ${golongan} \n
+          tanggal ${tanggal} \n
+          bulan ${bulan} \n
+          ${tahun} \n
+          ${identitas}`)
+    }
+    alert(cariKode())
+
+  </script>
+</body>
+</html>

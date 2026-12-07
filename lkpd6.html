@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//     no1 jika menginput ke-15 siswa
+//         function cariJuaraKelas() {
+//     let juaraNama = "";
+//     let totalTertinggi = 0;
+//     let rataRataJuara = 0;
+
+//     for (let i = 1; i <= 15; i++) {
+//         let nama = prompt(`Masukkan nama siswa ke-${i}:`);
+//         let mtk = Number(prompt(`Nilai MTK ${nama}:`));
+//         let indo = Number(prompt(`Nilai INDO ${nama}:`));
+//         let ingg = Number(prompt(`Nilai INGG ${nama}:`));
+//         let dpk = Number(prompt(`Nilai DPK ${nama}:`));
+//         let agama = Number(prompt(`Nilai Agama ${nama}:`));
+//         let kehadiran = Number(prompt(`Persentase kehadiran ${nama} (0-100):`));
+
+//         let total = mtk + indo + ingg + dpk + agama;
+//         let rataRata = total / 5;
+
+//         if (total >= 475 && kehadiran === 100) {
+//             if (total > totalTertinggi) {
+//                 totalTertinggi = total;
+//                 rataRataJuara = rataRata;
+//                 juaraNama = nama;
+//             }
+//         }
+//     }
+
+//     if (juaraNama !== "") {
+//         console.log("=== JUARA KELAS ===");
+//         console.log(`Nama      : ${juaraNama}`);
+//         console.log(`Total     : ${totalTertinggi}`);
+//         console.log(`Rata-rata : ${rataRataJuara}`);
+//     } else {
+//         console.log("Tidak ada siswa yang memenuhi syarat juara kelas.");
+//     }
+// }
+
+// cariJuaraKelas();
+
+
+//     no1 jika ingin mengetahui juara kelas atau tidak
+//     function JuaraKelas() {
+      
+//     let nama = prompt("Nama siswa:");
+
+//     let mtk = Number(prompt("Nilai MTK:"));
+//     let indo = Number(prompt("Nilai INDO:"));
+//     let ingg = Number(prompt("Nilai INGG:"));
+//     let dpk = Number(prompt("Nilai DPK:"));
+//     let agama = Number(prompt("Nilai Agama:"));
+
+//     let hadir = Number(prompt("Kehadiran (%):"));
+
+//     let total = mtk + indo + ingg + dpk + agama;
+//     let rata = total / 5;
+
+//     if (total >= 475 && hadir == 100) {
+//         alert(
+//             "NAMA: " + nama +
+//             "\nTOTAL NILAI: " + total +
+//             "\nRATA-RATA: " + rata +
+//             "\nSTATUS:SELAMAT ANDA SUDAH  MEMENUHI SYARAT JUARA"
+//         );
+//     } else {
+//         alert(
+//             "NAMA: " + nama +
+//             "\nTOTAL NILAI: " + total +
+//             "\nRATA-RATA: " + rata +
+//             "\nSTATUS: TIDAK MEMENUHI SYARAT"
+//         );
+//     }
+// }
+
+// JuaraKelas();
+
+
+// no 2
+function soal2() {
+            var vip, eksekutif, ekonomi, jumlahtiket, diskonvip, diskonekse, diskoneknom;
+
+            jumlahtiket = 5;
+            vip = Number(window.prompt('Enter a value for vip'));
+            if (vip >= 35) {
+                diskonvip = 25;
+            } else {
+                if (vip >= 20 && vip < 35) {
+                    diskonvip = 15;
+                } else {
+                    diskonvip = 5;
+                }
+            }
+            eksekutif = Number(window.prompt('Enter a value for eksekutif'));
+            if (eksekutif >= 40) {
+                diskonekse = 20;
+            } else {
+                if (eksekutif >= 20 && eksekutif < 35) {
+                    diskonekse = 10;
+                } else {
+                    diskonekse = 2;
+                }
+            }
+            ekonomi = Number(window.prompt('Enter a value for ekonomi'));
+            diskoneknom = 7;
+            window.alert(
+            "jumlah tiket vip terjual = " + vip + "\n"+
+            "jumlah tiket eksekutif terjual = " + eksekutif + "\n" +
+            "jumlah tiket ekonomi terjual = " + ekonomi + "\n"+
+            "jumlah keuntungan diskon vip sebesar = " + diskonvip + "%" + "\n" + 
+            "jumlah keuntungan diskon eksekutif sebesar = " + diskonekse + "%" + "\n" +
+            "jumlah keuntungan diskon ekonomi sebesar = " + diskoneknom + "%");
+        }
+
+        soal2();
+
+    </script>
+</body>
+</html>
